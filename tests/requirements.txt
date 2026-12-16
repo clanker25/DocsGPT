@@ -1817,9 +1817,9 @@ mdurl==0.1.2 \
     --hash=sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8 \
     --hash=sha256:bb413d29f5eea38f31dd4754dd7377d4465116fb207585f97bf925588687c1ba
     # via markdown-it-py
-mirakuru==3.1.0 \
-    --hash=sha256:e6d6a9a4072aa6256615a15bf75270e49d8739d8d7903f50153fe6e516d0dd55 \
-    --hash=sha256:fc4feb871d08dcf7dd392baa6ab99de9e44393c2cb8c51d317ea1a9c9639e7f7
+mirakuru==4.0.0 \
+    --hash=sha256:d991af482bd66be64a72cdab72dafe0fcc1ad4467e64d366f376611015fee063 \
+    --hash=sha256:e15a2074ec81b4596bd083c12033d1add3617560156771f07ee82592db0fd5a3
     # via pytest-postgresql
 mmh3==5.3.1 \
     --hash=sha256:010dcd7406c2f77b978beaadfeb7a01d4f7868ce862f6273b1c37bd902267394 \
