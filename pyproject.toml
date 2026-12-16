@@ -170,7 +170,7 @@ milvus = [
 # an Elasticsearch 9 server, while 8.x talks to 8.x servers and (through REST
 # compatibility) to 9.x ones.
 elasticsearch = [
-  "elasticsearch>=8.19.3,<9",
+  "elasticsearch>=8.19.3,<10",
 ]
 # VECTOR_STORE=mongodb (Atlas $vectorSearch), and scripts/db/backfill.py, which
 # copies user data out of a legacy MongoDB install.
