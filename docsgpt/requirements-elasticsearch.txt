@@ -617,9 +617,9 @@ dataclasses-json==0.6.7 \
     --hash=sha256:0dbf33f26c8d5305befd61b39d2b3414e8a407bedc2834dea9b8d642666fb40a \
     --hash=sha256:b6b3e528266ea45b9535223bc53ca645f5208833c29229e847b3f26a1cc55fc0
     # via docsgpt
-daytona==0.240.0 \
-    --hash=sha256:05b0ac8d08f8960459c17948b09ecb37465b7f9b5cac60abd42974740a87f61c \
-    --hash=sha256:9ca0254b7c4438ba76e7ca0903da39bc7b7a215acfdf0f017fe912e3e3626323
+daytona==2.12.0 \
+    --hash=sha256:1de3f2b8e6e703b6633eb15d050396b48d76f0c3672c638f294a126f35e09be3 \
+    --hash=sha256:ca345f319b0a6c04224970bda8936206e234b89ef5b4b396800c2916ce2f1811
     # via docsgpt
 daytona-analytics-api-client==0.240.0 \
     --hash=sha256:0b8dd054c92e9b3c50bdb060a192196cd5ee06bf4229193c39cf484ffa5ed303 \
