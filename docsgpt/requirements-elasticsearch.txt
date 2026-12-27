@@ -2033,9 +2033,9 @@ opentelemetry-distro==0.67b1 \
     --hash=sha256:52b5725da263f47236080f8388c931d9530f84e9dd9fbf54fc8f161b6c9da0cb \
     --hash=sha256:c6a1261a991dd3b7ccee777549245a74efc7c9e6c79c0f5929fcc4eba6bf67c9
     # via docsgpt
-opentelemetry-exporter-http-transport==0.67b1 \
-    --hash=sha256:2e55ea4688b72b235959863f049d086028cf07adbcae7b7f92921bba19080645 \
-    --hash=sha256:6033e0c5e4bbd071027c35d0672e007212442d4000581161bb68ebc1c92c58a6
+opentelemetry-exporter-http-transport==0.67b2 \
+    --hash=sha256:028d48b43a204239f703361310256562f93632de60123f11c349c65376b74f99 \
+    --hash=sha256:4760070e15a3ae62ecbd82f3ac0534237330afb88972935c271ddae44a762564
     # via opentelemetry-exporter-otlp-proto-http
 opentelemetry-exporter-otlp==1.46.1 \
     --hash=sha256:a1b994008be8f604b6cc77d7597104bb639477121e6214cf283e84ea5faf2097 \
